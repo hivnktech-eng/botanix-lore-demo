@@ -1,0 +1,29 @@
+﻿src/App.tsx(1,1): error TS6133: 'useState' is declared but its value is never read.
+src/components/About.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/CallToAction.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/ContactForm.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/components/ContactForm.tsx(6,25): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/ContactForm.tsx(8,15): error TS2345: Argument of type '"Message sent successfully! We will get back to you shortly."' is not assignable to parameter of type 'SetStateAction<null>'.
+src/components/ContactForm.tsx(39,52): error TS2322: Type 'string' is not assignable to type 'number'.
+src/components/FAQ.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/components/FAQ.tsx(14,19): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+src/components/FeatureGrid.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/Footer.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/Footer.tsx(2,10): error TS2305: Module '"lucide-react"' has no exported member 'Instagram'.
+src/components/Footer.tsx(2,21): error TS2305: Module '"lucide-react"' has no exported member 'Facebook'.
+src/components/Footer.tsx(2,31): error TS2305: Module '"lucide-react"' has no exported member 'Twitter'.
+src/components/FounderStory.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/Hero.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/Ingredients.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/Navbar.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/components/Portfolio.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/ProductCatalog.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/components/ProductCatalog.tsx(37,81): error TS2345: Argument of type '{ id: number; name: string; price: string; category: string; image: string; ingredients: string[]; desc: string; }' is not assignable to parameter of type 'SetStateAction<null>'.
+  Type '{ id: number; name: string; price: string; category: string; image: string; ingredients: string[]; desc: string; }' provides no match for the signature '(prevState: null): null'.
+src/components/ProductCatalog.tsx(58,64): error TS2339: Property 'image' does not exist on type 'never'.
+src/components/ProductCatalog.tsx(58,86): error TS2339: Property 'name' does not exist on type 'never'.
+src/components/ProductCatalog.tsx(60,32): error TS2339: Property 'name' does not exist on type 'never'.
+src/components/ProductCatalog.tsx(61,57): error TS2339: Property 'price' does not exist on type 'never'.
+src/components/ProductCatalog.tsx(62,53): error TS2339: Property 'desc' does not exist on type 'never'.
+src/components/ProductCatalog.tsx(64,64): error TS2339: Property 'ingredients' does not exist on type 'never'.
+src/components/Testimonials.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
