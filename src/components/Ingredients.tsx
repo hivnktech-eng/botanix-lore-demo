@@ -1,6 +1,6 @@
-import ingredientsImg from '../assets/ingredients_1776437472586.png';
-
 const Ingredients = () => {
+  const ingredientsImg = '/ingredients_1776437472586.png';
+
   return (
     <section id="ingredients" className="section-container ingredients-section">
       <div className="ingredients-grid">

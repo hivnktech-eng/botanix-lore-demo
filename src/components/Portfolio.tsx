@@ -1,7 +1,7 @@
-import prodImg from '../assets/product_1_1776437430658.png';
-import ingImg from '../assets/ingredients_1776437472586.png';
-
 const Portfolio = () => {
+  const prodImg = '/product_1_1776437430658.png';
+  const ingImg = '/ingredients_1776437472586.png';
+
   return (
     <section className="section-container portfolio-section">
       <div className="text-center mb-4">

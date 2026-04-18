@@ -1,12 +1,10 @@
 import { useState } from 'react';
-import productImage from '../assets/product_1_1776437430658.png';
 import { ShoppingBag, Eye, X } from 'lucide-react';
-
 const DUMMY_PRODUCTS = [
-  { id: 1, name: 'Luminous Glow Serum', price: '₹5,600', category: 'serum', image: productImage, ingredients: ['Vitamin C', 'Sea Kelp'], desc: 'A brightening botanical powerhouse.' },
-  { id: 2, name: 'Verdant Night Cream', price: '₹7,000', category: 'moisturizer', image: productImage, ingredients: ['Bakuchiol', 'Squalane'], desc: 'Cellular repair while you sleep.' },
-  { id: 3, name: 'Dew Drops Essence', price: '₹3,700', category: 'toner', image: productImage, ingredients: ['Rose Water', 'Aloe'], desc: 'Instant hydration and prep.' },
-  { id: 4, name: 'Earthy Clay Mask', price: '₹4,500', category: 'mask', image: productImage, ingredients: ['French Green Clay', 'Matcha'], desc: 'Deep pore purification.' },
+  { id: 1, name: 'Luminous Glow Serum', price: '₹5,600', category: 'serum', image: '/product_1_1776437430658.png', ingredients: ['Vitamin C', 'Sea Kelp'], desc: 'A brightening botanical powerhouse.' },
+  { id: 2, name: 'Verdant Night Cream', price: '₹7,000', category: 'moisturizer', image: '/product_1_1776437430658.png', ingredients: ['Bakuchiol', 'Squalane'], desc: 'Cellular repair while you sleep.' },
+  { id: 3, name: 'Dew Drops Essence', price: '₹3,700', category: 'toner', image: '/product_1_1776437430658.png', ingredients: ['Rose Water', 'Aloe'], desc: 'Instant hydration and prep.' },
+  { id: 4, name: 'Earthy Clay Mask', price: '₹4,500', category: 'mask', image: '/product_1_1776437430658.png', ingredients: ['French Green Clay', 'Matcha'], desc: 'Deep pore purification.' },
 ];
 
 interface ProductCatalogProps {

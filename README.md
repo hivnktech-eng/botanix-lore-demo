@@ -1,73 +1,55 @@
-# React + TypeScript + Vite
+# Botanix Lore | Premium Organic Skincare
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium e-commerce experience for Botanix Lore, built with React, TypeScript, and Vite.
 
-Currently, two official plugins are available:
+## 🚀 Deployment Guide
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is optimized and ready for deployment on any static hosting platform.
 
-## React Compiler
+### 1. Vercel (Recommended)
+The easiest way to deploy is using Vercel:
+1. Push your code to a GitHub repository.
+2. Import the project into [Vercel](https://vercel.com).
+3. Vercel will automatically detect Vite and use the `vercel.json` for routing.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 2. Netlify
+1. Push your code to GitHub.
+2. Create a new site on [Netlify](https://www.netlify.com) from your repo.
+3. The `netlify.toml` file handles the build command (`npm run build`) and directory (`dist`).
 
-## Expanding the ESLint configuration
+### 3. GitHub Pages
+1. Install the `gh-pages` package: `npm install gh-pages --save-dev`.
+2. Add `"predeploy": "npm run build"` and `"deploy": "gh-pages -d dist"` to your `scripts` in `package.json`.
+3. Run `npm run deploy`.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tech Stack
+- **Framework:** [React 19](https://react.dev/)
+- **Build Tool:** [Vite 8](https://vite.dev/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Styling:** Vanilla CSS (Modern CSS variables & Flexbox/Grid)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📦 Features
+- ✅ Fully Responsive Design
+- ✅ Smooth Scroll Animations
+- ✅ Dynamic Shopping Cart
+- ✅ SEO Optimized Meta Tags
+- ✅ Open Graph & Twitter Card support
+- ✅ SPA Routing Configuration
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🔧 Development
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📄 License
+MIT
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```

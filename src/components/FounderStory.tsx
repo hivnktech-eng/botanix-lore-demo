@@ -1,6 +1,6 @@
-import founderImage from '../assets/founder_1776437454560.png';
-
 const FounderStory = () => {
+  const founderImage = '/founder_1776437454560.png';
+
   return (
     <section id="story" className="section-container founder-section">
       <div className="founder-grid">

@@ -1,6 +1,6 @@
-import heroBgImage from '../assets/hero_bg_1776437411813.png'; // Make sure this matches the copied file
-
 const Hero = () => {
+  const heroBgImage = '/hero_bg_1776437411813.png';
+
   return (
     <section id="home" className="hero" style={{ backgroundImage: `url(${heroBgImage})` }}>
       <div className="hero-overlay"></div>
